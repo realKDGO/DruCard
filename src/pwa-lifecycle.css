@@ -1,0 +1,14 @@
+.pwa-modal-backdrop{position:fixed;inset:0;z-index:90;background:#05050bdd;backdrop-filter:blur(9px);display:grid;place-items:center;padding:20px}
+.pwa-modal-backdrop.blocking{z-index:100}
+.pwa-modal{position:relative;width:min(100%,400px);max-height:min(88vh,700px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 22px 22px;text-align:center;box-shadow:0 30px 90px #000d}
+.pwa-modal-close{position:absolute;right:14px;top:14px;width:36px;height:36px;border:0;border-radius:50%;background:var(--card2);color:var(--muted);font-size:22px}
+.pwa-modal>i{width:60px;height:60px;border-radius:18px;background:#6d28d91f;border:1px solid #6d28d955;color:var(--violet);display:grid;place-items:center;margin:0 auto 18px;font-style:normal}
+.pwa-modal>i svg{width:27px;height:27px;stroke:currentColor}
+.pwa-modal>small{display:block;color:var(--muted);font-size:10px;font-weight:850;letter-spacing:.13em}
+.pwa-modal>h2{font-family:var(--display);font-size:32px;margin:6px 0 14px}
+.pwa-modal>p{color:var(--muted);line-height:1.6;margin:0 0 18px}
+.pwa-modal>.secondary{margin-top:9px}
+
+.pwa-modal-backdrop{padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));overflow:hidden}
+.pwa-modal{min-height:0;min-width:0;max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch;overflow-wrap:anywhere}
+@media(max-width:360px){.pwa-modal{padding:22px 16px 16px}.pwa-modal>h2{font-size:25px}}
